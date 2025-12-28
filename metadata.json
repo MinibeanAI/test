@@ -1,0 +1,7 @@
+{
+  "name": "SnapClean AI",
+  "description": "Professional product photo cleanup and background removal using Gemini 2.5 Flash Image. Simply type instructions to transform your product shots.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
