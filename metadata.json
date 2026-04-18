@@ -1,6 +1,6 @@
 {
-  "name": "SnapClean AI",
-  "description": "Professional product photo cleanup and background removal using Gemini 2.5 Flash Image. Simply type instructions to transform your product shots.",
+  "name": "AI Tennis Coach",
+  "description": "Capture your tennis swing and get instant professional coaching from AI Coach Alex — with real-time streaming analysis and motivating voice feedback.",
   "requestFramePermissions": [
     "camera"
   ]
